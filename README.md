@@ -14,16 +14,16 @@ I'm **Mohammed Roshan**, a Computer Science and Engineering (AI-ML) undergraduat
 
 I'm passionate about building intelligent, practical, and impactful technology solutions by combining software engineering with artificial intelligence and machine learning.
 
-- 🤖 Interested in Artificial Intelligence, Machine Learning, and Explainable AI.
-- 🧠 Exploring Federated Learning, Responsible AI, and privacy-preserving systems.
-- 💻 Experienced in Python, Java, and full-stack application development.
-- 🔍 Enjoy solving algorithmic challenges and exploring innovative technologies.
-- 🚀 Focused on transforming complex ideas into efficient, scalable applications.
-- 🤝 Open to collaborating on AI/ML, Python, and software development projects.
+- Interested in Artificial Intelligence, Machine Learning, and Explainable AI.
+- Exploring Federated Learning, Responsible AI, and privacy-preserving systems.
+- Experienced in Python, Java, and full-stack application development.
+- Enjoy solving algorithmic challenges and exploring innovative technologies.
+- Focused on transforming complex ideas into efficient, scalable applications.
+- Open to collaborating on AI/ML, Python, and software development projects.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 **Programming Languages**
 
@@ -66,7 +66,7 @@ Alliance University | 2026
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 1. Transparency in Recommendation Systems Based on X-AI
 
