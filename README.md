@@ -8,7 +8,7 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 I'm **Mohammed Roshan**, a Computer Science and Engineering (AI-ML) undergraduate at **Alliance University**, graduating in 2026.
 
